@@ -26,6 +26,7 @@ dependencies {
     testImplementation platform('io.cucumber:cucumber-bom:8.1.0')
     testImplementation 'io.cucumber:cucumber-java'
     testImplementation 'io.cucumber:cucumber-junit-platform-engine'
+    testImplementation 'io.cucumber:cucumber-picocontainer'
 
     // Selenium
     testImplementation 'org.seleniumhq.selenium:selenium-java:4.54.0'
