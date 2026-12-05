@@ -1,0 +1,30 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.acmebank.qa'
+version = '1.0-SNAPSHOT'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // JUnit
+    testImplementation platform('org.junit:junit-bom:6.1.3')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+
+    // Selenium
+    testImplementation 'org.seleniumhq.selenium:selenium-java:4.54.0'
+}
+
+test {
+    useJUnitPlatform()
+}
